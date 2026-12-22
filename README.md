@@ -9,7 +9,6 @@ The system uses infrared (IR) sensors to detect movement, an Arduino microcontro
 It also automatically controls lights and a fan based on the number of people present in the room.
 
 ## Project Photograph
-
 ![Bidirectional Visitors Counter](visiters%20counter.jpg)
 
 ## Hardware Components
