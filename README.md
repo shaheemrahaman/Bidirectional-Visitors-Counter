@@ -2,38 +2,54 @@
 
 ## Project Overview
 
-The Bidirectional Visitors Counter is an electronic system designed to count the number of people entering and exiting a room.
+A microcontroller-based visitor counting system developed using Arduino and IR sensors. The system detects people entering and exiting a room, displays the current occupancy on an LCD and automatically controls electrical appliances based on the number of people present.
 
-The system uses infrared (IR) sensors to detect movement and a microcontroller to calculate the total number of people inside the room.
+## Hardware Components
 
-## Components Used
-
-- Arduino / Microcontroller
-- Infrared (IR) Sensors
-- LCD Display
-- Relay Module
-- Light
-- Fan
-- Connecting Wires
-- Power Supply
+- Arduino microcontroller
+- 2 IR sensors
+- 16x2 I2C LCD Display
+- Relay modules
+- Bulbs
+- DC motor / Fan
+- Connecting wires
+- Power supply
 
 ## Working Principle
 
-1. When a person enters the room, the entry IR sensor detects movement.
-2. The visitor count increases by one.
-3. When a person exits, the exit IR sensor detects movement.
-4. The visitor count decreases by one.
-5. The LCD displays the current number of people inside.
-6. Lighting and fan control are automated based on room occupancy.
+1. The entry IR sensor detects a person entering the room and increments the count.
+2. The exit IR sensor detects a person leaving and decrements the count.
+3. The LCD displays the current number of people inside the room.
+4. When the room is empty, the lights and motor are switched OFF.
+5. When at least one person is present, the first bulb and motor are switched ON.
+6. When the visitor count exceeds five, the second bulb is switched ON.
 
-## Features
+## Pin Configuration
 
-- Automatic entry and exit detection.
-- Real-time visitor counting.
-- Automatic light and fan control.
-- IR sensor-based detection.
+| Component | Arduino Pin |
+|---|---|
+| Entry IR Sensor | 8 |
+| Exit IR Sensor | 9 |
+| First Bulb Relay | 10 |
+| Motor Relay | 11 |
+| Second Bulb Relay | 12 |
+| I2C LCD | SDA / SCL |
 
-## Applications
+## Software and Libraries
+
+- Arduino IDE
+- LiquidCrystal_I2C Library
+- Wire Library
+
+## Key Features
+
+- Bidirectional visitor counting.
+- Real-time occupancy display.
+- Automatic lighting control.
+- Automatic motor/fan control.
+- Additional bulb control based on occupancy.
+
+## Project Applications
 
 - Offices
 - Classrooms
@@ -41,6 +57,8 @@ The system uses infrared (IR) sensors to detect movement and a microcontroller t
 - Libraries
 - Smart buildings
 
-## Project Category
+## Author
 
-Embedded Systems | Arduino | Sensors | Automation | IoT
+Shaheem Rahaman
+
+Electronics and Communication Engineering Graduate
